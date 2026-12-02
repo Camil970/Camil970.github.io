@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-labelledby="title desc">
+<title id="title">A creative workspace</title><desc id="desc">A laptop, books, a cup, and a leafy plant on a desk in soft lavender tones.</desc>
+<rect width="760" height="560" rx="30" fill="#e8dfee"/>
+<circle cx="590" cy="120" r="72" fill="#d3c0df"/>
+<rect x="95" y="390" width="570" height="28" rx="14" fill="#987eaa"/>
+<rect x="130" y="418" width="28" height="90" rx="8" fill="#80678f"/><rect x="600" y="418" width="28" height="90" rx="8" fill="#80678f"/>
+<rect x="250" y="190" width="300" height="195" rx="16" fill="#51445d"/>
+<rect x="265" y="205" width="270" height="165" rx="8" fill="#f7f2fa"/>
+<rect x="290" y="230" width="150" height="12" rx="6" fill="#b49ac4"/><rect x="290" y="255" width="210" height="8" rx="4" fill="#d8c9e0"/><rect x="290" y="273" width="185" height="8" rx="4" fill="#d8c9e0"/>
+<rect x="220" y="385" width="360" height="15" rx="8" fill="#74617f"/>
+<rect x="95" y="330" width="125" height="60" rx="8" fill="#c4a9d3"/><rect x="105" y="310" width="105" height="22" rx="5" fill="#a98bbd"/>
+<rect x="112" y="286" width="92" height="22" rx="5" fill="#d9c6e3"/>
+<path d="M620 390 Q585 330 615 275 Q645 310 620 390" fill="#718d78"/><path d="M620 390 Q650 325 690 310 Q680 365 620 390" fill="#8eaa8d"/><path d="M620 390 Q580 350 565 300 Q610 315 620 390" fill="#91a88d"/><path d="M620 390 L620 250" stroke="#59745f" stroke-width="8" stroke-linecap="round"/>
+<path d="M575 390 L665 390 L650 470 L590 470 Z" fill="#b68fae"/><ellipse cx="620" cy="390" rx="45" ry="12" fill="#d2b8d1"/>
+<rect x="475" y="325" width="48" height="60" rx="9" fill="#c99e8a"/><path d="M523 340 Q555 338 548 360 Q544 376 523 371" fill="none" stroke="#c99e8a" stroke-width="9"/>
+<path d="M0 520 Q170 485 330 520 T760 510 L760 560 L0 560Z" fill="#d8c9e0"/>
+</svg>

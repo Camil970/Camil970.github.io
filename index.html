@@ -1,49 +1,86 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<style>
-body {
-    background: lightgreen;
-    font-family: Verdana;
-}  
-#content {
-    background: lightyellow;
-    min-width: 200px;
-    max-width: 500px;
-    padding: 50px;
-    margin: auto;
-    margin-top: -50px;
-    line-height: 150%;
-}
-h1 {
-    letter-spacing: 2px;
-    font-size: 16px;
-    text-align: center;
-}
-h2 {
-    font-size: 14px;
-    text-align: center;
-}
-h3 {
-    font-size: 12px;
-}
-</style>
-</head>    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio sharing education, interests, and goals.">
+  <title>My Portfolio | Welcome</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("portfolio-theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+    })();
+  </script>
+</head>
 <body>
-    <div id="content">
-        <h1>Camila Useche</h1>
-        <h2>Sophmore in Greenville, South Carolina</h2>
-        
-         <p>I am a Sophmore at Bob Jones University studying political scienece. I do don't currently work.</p>
-         <p>
-            I am a member of Trinity Bible Church. My favorite website is  
-            <a href="https://www.netflix.com/browse">here</a>, and you can email me  
-            <a href="mailto:cusec871@students.bju.edu">here</a>.
-         </p> 
-         <p>
-            I enjoy reading and watching shows.
-         </p>
-        <h3>EDUCATION</h3>
-        Political Science <br />
-        Bob Jones University<br />
-    </div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="My Portfolio home">MY PORTFOLIO</a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="interests.html">Interests</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">☾ <span>Dark mode</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WELCOME</p>
+        <h1>A little space to share <span>who I am.</span></h1>
+        <p class="intro">Welcome to my personal portfolio. This website is a place to introduce myself, share a few interests, and highlight the experiences and goals that are important to me.</p>
+        <div class="hero-actions">
+          <a class="button-link" href="about.html">Get to know me</a>
+          <a class="text-link" href="interests.html">Explore my interests →</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="assets/portfolio-illustration.svg" alt="Illustration of a desk with a laptop, books, and a plant">
+        <p class="image-caption">Curiosity • Creativity • Growth</p>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-heading">
+        <p class="eyebrow">A QUICK INTRODUCTION</p>
+        <h2>What you'll find here</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="card-number">01</span>
+          <h3>About me</h3>
+          <p>A short introduction, educational background, and the values that guide my goals.</p>
+          <a href="about.html">Read my introduction →</a>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">02</span>
+          <h3>My interests</h3>
+          <p>A look at the subjects, activities, and ideas that inspire me outside the classroom.</p>
+          <a href="interests.html">Explore my interests →</a>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">03</span>
+          <h3>Looking ahead</h3>
+          <p>Learning is an ongoing process. I value new experiences, thoughtful questions, and opportunities to grow.</p>
+          <a href="about.html#goals">View my goals →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-panel">
+      <p class="eyebrow">A THOUGHT TO KEEP</p>
+      <p class="quote">“The future depends on what you do today.”</p>
+      <p class="quote-credit">— Mahatma Gandhi</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> My Portfolio</span>
+    <span>Created as a personal website project</span>
+  </footer>
+  <script src="script.js"></script>
 </body>
+</html>
